@@ -1,0 +1,7 @@
+name: self_improve
+description: Reflexion-based self-improving skill
+version: 1.0
+inputs:
+  - task
+outputs:
+  - improved_result
